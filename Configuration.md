@@ -1,6 +1,6 @@
 # Configuration
 
-**IMPORTANT: The mod's config doesn't seem to get overwritten between updates. You'll need to reset your config file when updating to make sure you have control over the latest configuration options.**
+**IMPORTANT: The mod's config is not overwritten between updates. ** You'll need to reset your config file when updating to make sure you have control over the latest configuration options.**
 
 `enableInstructions`: Controls whether or not instructions should be displayed and tracked. (Default: `true`)
 
