@@ -1,4 +1,4 @@
-# Config
+# Configuration
 
 **IMPORTANT: The mod's config doesn't seem to get overwritten between updates. You'll need to reset your config file when updating to make sure you have control over the latest configuration options.**
 
