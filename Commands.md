@@ -1,5 +1,3 @@
-# Commands
-
 ## Instructions
 
 `/instructions reset` | Restarts the in-game guide that initially displays.
