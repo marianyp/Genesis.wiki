@@ -26,7 +26,7 @@ To define an age JSON within your datapack, create the directory `data/your_data
 
 ### Age Example
 
-Diamond Armor Age:
+"Diamond Armor" Age:
 
 ```json
 {
@@ -74,7 +74,7 @@ To define an instruction JSON within your datapack, create the directory `data/y
 
 ### Instruction Example
 
-Find Clay Instruction:
+"Find Clay" Instruction:
 
 ```json
 {
@@ -106,6 +106,12 @@ Find Clay Instruction:
   ]
 }
 ```
+
+# Removing Ages/Instructions
+
+If you find yourself wanting to remove any of the ages or instructions that Genesis or another mod/datapack adds, simply overwrite the age/instruction.
+
+For example, to remove the "Furnace Block Age" create the file `data/genesis/age/blocks/furnace.json` and leave it empty.
 
 # Healthy Stew Recipe
 
