@@ -1,0 +1,18 @@
+# Kiln
+
+An early game block that doesn't require coal, charcoal, or any other traditional fuel to use. Instead, it is heated in-world using a campfire. It can be heated using either a regular Campfire or a Soul Campfire. The Kiln takes 45 seconds to cook one item, as opposed to Vanilla Minecraft's Furnace, which takes 10 seconds to cook one item.
+
+<img width="787" height="509" alt="image" src="https://github.com/user-attachments/assets/e043d367-e324-4f2b-8845-98e34c847cf6" />
+
+# Terracotta Cauldron
+
+A new cauldron block that can be used to obtain various resources more conveniently. You can right-click either Dirt, Gravel, Soul Sand, or Soul Sand into a Terracotta Cauldron to insert it. Then you can either right-click the top of the cauldron with your hand or with a [Brush](https://minecraft.wiki/w/Brush). Using a brush is both faster and more efficient, as it yields a higher return.
+
+| Block | Without Brush | With Brush |
+| ----- | ------------- | ---------- |
+| Dirt | 0 - 2 Clay | 1 - 2 Clay |
+| Gravel | 0 - 2 Flint | 1 - 2 Flint |
+| Soul Sand / Soul Soil | A Bone, Gold Nugget, Skeleton Skull, Wither Skeleton Skull, or nothing | Same, but better chance to get rare items
+
+<img width="852" height="718" alt="image" src="https://github.com/user-attachments/assets/6395e22b-78f1-495e-933a-0074a7faacc2" />
+
