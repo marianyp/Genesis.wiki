@@ -6,7 +6,7 @@ An early game block that doesn't require coal, charcoal, or any other traditiona
 
 # Terracotta Cauldron
 
-A new cauldron block that can be used to obtain various resources more conveniently. You can right-click either Dirt, Gravel, Soul Sand, or Soul Sand into a Terracotta Cauldron to insert it. Then you can either right-click the top of the cauldron with your hand or with a [Brush](https://minecraft.wiki/w/Brush). Using a brush is both faster and more efficient, as it yields a higher return.
+A new cauldron block that can be used to obtain various resources more conveniently. You can right-click either Dirt, Gravel, Soul Sand, or Soul Soil into a Terracotta Cauldron to insert it. Then you can either right-click the top of the cauldron with your hand or with a [Brush](https://minecraft.wiki/w/Brush). Using a brush is both faster and more efficient, as it yields a higher return.
 
 | Block | Without Brush | With Brush |
 | ----- | ------------- | ---------- |
