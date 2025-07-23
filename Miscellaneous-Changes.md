@@ -1,5 +1,3 @@
-# Miscellaneous Changes
-
 ## Crafter Changes
 
 The Crafter cannot craft locked items, such as iron tools, diamond armor, furnaces, etc. This is to avoid cheesing the Age system by having The Crafter craft these locked items for players who have not yet completed the age the items are locked by.
