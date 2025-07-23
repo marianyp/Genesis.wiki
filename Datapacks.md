@@ -20,7 +20,7 @@ To define an age JSON within your datapack, create the directory `data/your_data
 
 `criteria`: (Optional) The criteria required to complete the age. When left empty, the age will be earned automatically. See the [Advancement's criteria definition](https://minecraft.wiki/w/Advancement_definition#Criteria) for more information on the definition for this field.
 
-`requirements`: (Optional) Specifies the minimum criteria that can be achieved to complete the age. When left empty, all `criteria` entries will be required. See the [Advancement's requirements definition](https://minecraft.wiki/w/Advancement_definition) for more information on the definition for this field.
+`requirements`: (Optional) Specifies the minimum criteria that can be achieved to complete the age. When left empty, all criteria entries will be required. See the [Advancement's requirements definition](https://minecraft.wiki/w/Advancement_definition) for more information on the definition for this field.
 
 `display`: (Required) An object containing the icon, title, and description (optional) for the age.
 
