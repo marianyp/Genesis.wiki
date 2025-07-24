@@ -58,6 +58,8 @@ To define an age JSON within your datapack, create the directory `data/your_data
 
 # Instructions
 
+<img width="656" height="128" alt="image" src="https://github.com/user-attachments/assets/790a4d6a-4e0f-4c11-a548-ab6ca614184d" />
+
 As mentioned, Instructions are wrappers for Advancements. The primary difference between an Advancement and an Instruction is that Instructions are constantly displayed on the player's screen until they are completed. This is useful for teaching players how to use new mechanics in your mod/modpack/datapack. They are very similar to vanilla Minecraft's [Tutorial hints](https://minecraft.wiki/w/Tutorial_hints).
 
 To define an instruction JSON within your datapack, create the directory `data/your_datapack_namespace/instruction`. This folder is where your instruction definitions will live. The instruction definitions themselves can be named anything.
