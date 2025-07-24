@@ -46,3 +46,9 @@ Healthy Stew is a new food and healing item that gives regeneration for 10 secon
 There are now Raw Item/Block variants for every vanilla ore, including Ancient Debris. This means that to use the ores that you mine, you will first have to process them. However, this also means that Fortune now works on Ancient Debris.
 
 <img alt="array of raw ores" src="https://github.com/user-attachments/assets/b274d4b1-a47b-44f6-8451-7e958bc59c10" />
+
+# Copper Gear
+
+The Copper Gear that is coming in Fall Drop 2025 has been backported into the Genesis mod. For more information on the stats of Copper gear, see the Minecraft Wiki's pages on [Armor](https://minecraft.wiki/w/Armor) and [Tools](https://minecraft.wiki/w/Tool).
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/98050d6c-5359-426b-8901-342707742783" />
