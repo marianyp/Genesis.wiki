@@ -10,5 +10,6 @@
 * [Future Plans](https://github.com/marianyp/Genesis/wiki/Future-Plans)
 * [Items](https://github.com/marianyp/Genesis/wiki/Items)
 * [Miscellaneous Changes](https://github.com/marianyp/Genesis/wiki/Miscellaneous-Changes)
+* [Mod Support](https://github.com/marianyp/Genesis/wiki/Mod-Support)
 * [Shared Ages](https://github.com/marianyp/Genesis/wiki/Shared-Ages)
 * [Tips](https://github.com/marianyp/Genesis/wiki/Tips)
