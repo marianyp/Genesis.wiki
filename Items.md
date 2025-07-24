@@ -60,3 +60,7 @@ There are now Raw Item/Block variants for every vanilla ore, including Ancient D
 The Copper Gear that is coming in Fall Drop 2025 has been backported into the Genesis mod. For more information on the stats of Copper gear, see the Minecraft Wiki's pages on [Armor](https://minecraft.wiki/w/Armor) and [Tools](https://minecraft.wiki/w/Tool).
 
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/98050d6c-5359-426b-8901-342707742783" />
+
+# Pale Garden Explorer Map & Deep Dark Explorer Map
+
+The Pale Garden biome and Ancient City structure can now both be found using the newly added Explorer Maps. Similar to other [Explorer Maps](https://minecraft.wiki/w/Explorer_Map), these maps can be found through trading with a Cartographer. The Pale Garden Explorer Map appears in Apprentice Cartographer trades, and the Deep Dark Explorer Map appears in Journeyman trades.
