@@ -48,3 +48,5 @@ Ages that do not need to be completed in order can be identified by their advanc
 | Sculk | Open a chest inside of an Ancient City. | Clay Shield Casts |
 | Wither | Kill the Wither. | Enchanted Golden Apples |
 | End | Complete all Story Ages. | The End Dimension |
+
+<img alt="ages advancement screen" src="https://github.com/user-attachments/assets/22b4c335-d12a-4504-9ed7-de80bb06889e" />
