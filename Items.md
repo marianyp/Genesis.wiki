@@ -18,6 +18,18 @@ The Clay Shield Cast, Clay Anvil Cast, and Clay Totem Cast can all be found in v
 | Clay Anvil Cast | Monster Room Chest, Ancient City Chest, Buried Treasure Chest, Desert Pyramid Archaeology, Trail Ruins, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
 | Clay Totem Cast | Jungle Temple Chest, Desert Pyramid Chest, Desert Pyramid Archaeology, Trail Ruins, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
 
+### Recipe Usage Examples
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/7a30024c-a276-48d1-b0ef-e2de87bfd807" />
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/0390c8db-e033-40c5-9b37-0cac30cf696f" />
+
+<br />
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/0567ca14-d65f-4715-91e3-9d803fe87475" />
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/44508be6-4606-43d9-a0b8-6376e885fe8d" />
+
 # Healthy Stew
 
 Healthy Stew is a new food and healing item that gives Regeneration 1 for 10 seconds, healing two hearts. To craft it, you will need a bowl, one distinct type of vegetation, and two of another distinct type of vegetation. Valid vegetation can be configured via a datapack. See the [Datapacks page](https://github.com/marianyp/Genesis/wiki/Datapacks#healthy-stew-recipe) for more information.
