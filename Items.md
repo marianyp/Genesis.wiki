@@ -4,7 +4,7 @@ Crafted with 2 [Flint](https://minecraft.wiki/w/Flint) in a crafting grid. Flint
 
 Flints can also be used to re-ignite an unlit campfire.
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/7963a737-591e-4df4-bc2f-44804441ad51" />
+<img width="256" height="256" alt="flints" src="https://github.com/user-attachments/assets/7963a737-591e-4df4-bc2f-44804441ad51" />
 
 # Clay Casts
 
@@ -38,3 +38,11 @@ Healthy Stew is a new food and healing item that gives regeneration for 10 secon
 * Poppy
 * Pumpkin
 * Sweet Berries
+
+<img width="256" height="256" alt="healthy stew" src="https://github.com/user-attachments/assets/6ea48196-dcf0-4943-98d9-0193854d97d9" />
+
+# Raw Ores
+
+There are now Raw Item/Block variants for every vanilla ore, including Ancient Debris. This means that to use the ores that you mine, you will first have to process them. However, this also means that Fortune now works on Ancient Debris.
+
+<img alt="array of raw ores" src="https://github.com/user-attachments/assets/b274d4b1-a47b-44f6-8451-7e958bc59c10" />
