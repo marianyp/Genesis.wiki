@@ -1,6 +1,8 @@
-Ages are the heart of the Genesis mod. Ages are a new type of Advancement that locks either an item, block, or dimension until the player completes the age. All ages (with the exception of the Story Age category) must be completed in order.
+Ages are the heart of the Genesis mod. Ages are a new type of Advancement that locks either an item, block, or dimension until the player completes the age.
 
-Ages that do not need to be completed in order can be identified by their advancement frame.
+### Order & Frames
+
+Some ages must be completed in order. Ages that do not need to be completed in order can be identified by their advancement frame.
 
 <img alt="parent optional age frames" src="https://github.com/user-attachments/assets/3d32acb8-54a8-40ad-ad0e-1902feb4e3b8" />
 
@@ -15,9 +17,9 @@ Ages that do not need to be completed in order can be identified by their advanc
 | Age | Requirements | Unlocks |
 | --- | ------------ | ------- |
 | Leather | Initial Armor Age. Given to you when joining the world. | N/A |
-| Copper | Break a leather armor item (helmet, chestplate, leggings, or boots). | Copper Armor |
-| Iron | Break a copper armor item (helmet, chestplate, leggings, or boots). | Iron Armor |
-| Diamond | Break an iron armor item (helmet, chestplate, leggings, or boots). | Diamond Armor |
+| Copper | Complete a [Trial Spawner](https://minecraft.wiki/w/Trial_Spawner) while wearing at least one leather armor piece. | Copper Armor |
+| Iron | Complete a [Ominous Trial Spawner](https://minecraft.wiki/w/Ominous_Trial_Spawner) while wearing at least one copper armor piece. | Iron Armor |
+| Diamond | Complete a [raid](https://minecraft.wiki/w/Raid). | Diamond Armor |
 
 # Tools Category
 
@@ -35,17 +37,17 @@ Ages that do not need to be completed in order can be identified by their advanc
 | --- | ------------ | ------- |
 | Clay | Initial Blocks Age. Given to you when joining the world. | N/A |
 | Furnace | Unlock the Iron Armor Age AND the Iron Tool Age. | Furnace, Blast Furnace, and Smoker |
+| Bed | Survive for 5 nights. | Beds |
 
 # Story Category
 
 | Age | Requirements | Unlocks |
 | --- | ------------ | ------- |
 | Survival | Initial Story Age. Given to you when joining the world. | N/A |
+| Garden | Kill a Creaking | Clay Shield Cast |
 | Nether | Enchant an item inside of an Enchanting Table | The Nether Dimension |
-| Night | Kill a Creaking | Beds |
-| Trial | Complete an [Ominous Trial Spawner](https://minecraft.wiki/w/Ominous_Trial_Spawner) | Clay Anvil Casts |
 | Ocean | Kill 3 Elder Guardians. | Trident |
-| Sculk | Open a chest inside of an Ancient City. | Clay Shield Casts |
+| Sculk | Open a chest inside of an Ancient City. | Clay Anvil Casts |
 | Wither | Kill the Wither. | Enchanted Golden Apples |
 | End | Complete all Story Ages. | The End Dimension |
 
