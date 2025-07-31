@@ -14,14 +14,6 @@ A new cauldron block that can be used to obtain various resources more convenien
 
 A new workbench that is used for crafting a variety of items, such as tools, shields, and even anvils and totems. To use, place a [hardened cast](https://github.com/marianyp/Genesis/wiki/Items#casts) inside the cast slot. Then craft the item like normal.
 
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/afc17634-67cb-46db-a1a9-fdf79b6da276" />
-
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/7b1f7ee1-4549-4c8e-9f68-d5e981937d14" />
-
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/4a617cfb-89f9-41d7-b2a3-861b6a35a77e" />
-
-<br />
-
 <img alt="image" src="https://github.com/user-attachments/assets/f0957594-b88a-46b1-8419-10c86167db6f" />
 
 # Kiln
