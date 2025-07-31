@@ -20,6 +20,8 @@ A new workbench that is used for crafting a variety of items, such as tools, shi
 
 <img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/4a617cfb-89f9-41d7-b2a3-861b6a35a77e" />
 
+<br />
+
 <img alt="image" src="https://github.com/user-attachments/assets/f0957594-b88a-46b1-8419-10c86167db6f" />
 
 # Kiln
