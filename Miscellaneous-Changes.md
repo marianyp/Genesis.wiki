@@ -14,7 +14,7 @@ To make the game more challenging and further increase the value of torches, the
 
 ### 🥤 Ominous Bottle Recipe
 
-The Ominous Bottle can now be brewed using a Honey Bottle and a Fermented Spider Eye. This is especially useful when attempting to complete the Trial Age.
+The Ominous Bottle can now be brewed using a Honey Bottle and a Fermented Spider Eye.
 
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/68939244-3a08-4230-aded-ba460028093e" />
 
