@@ -10,6 +10,18 @@ A new cauldron block that can be used to obtain various resources more convenien
 
 <img width="852" height="718" alt="image" src="https://github.com/user-attachments/assets/6395e22b-78f1-495e-933a-0074a7faacc2" />
 
+# Assembly Table
+
+A new workbench that is used for crafting a variety of items, such as tools, shields, and even anvils and totems. To use, place a [cast](https://github.com/marianyp/Genesis/wiki/Items#clay-casts) inside the cast slot. Then craft the item like normal.
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/afc17634-67cb-46db-a1a9-fdf79b6da276" />
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/7b1f7ee1-4549-4c8e-9f68-d5e981937d14" />
+
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/4a617cfb-89f9-41d7-b2a3-861b6a35a77e" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/f0957594-b88a-46b1-8419-10c86167db6f" />
+
 # Kiln
 
 An early game block that doesn't require coal, charcoal, or any other traditional fuel to use. Instead, it is heated in-world using a campfire. It can be heated using either a regular Campfire or a Soul Campfire. The Kiln takes 45 seconds to cook one item, as opposed to Vanilla Minecraft's Furnace, which takes 10 seconds to cook one item.
