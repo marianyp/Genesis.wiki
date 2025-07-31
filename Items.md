@@ -18,11 +18,11 @@ The Clay Shield Cast, Clay Anvil Cast, and Clay Totem Cast can all be found in v
 | Clay Anvil Cast | Ancient City Chest, Buried Treasure Chest, Desert Pyramid Archaeology, Monster Room Chest, Trail Ruins, Trial Chamber, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
 | Clay Totem Cast | Desert Pyramid Archaeology, Desert Pyramid Chest, Jungle Temple Chest, Trail Ruins, Trial Chamber, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
 
-<img width="1024" height="128" alt="image" src="https://github.com/user-attachments/assets/ba23d7b7-7dcd-4fbe-a878-eb907f892b88" />
+<img alt="image" src="https://github.com/user-attachments/assets/ba23d7b7-7dcd-4fbe-a878-eb907f892b88" />
 
 <br />
 
-<img width="1024" height="128" alt="image" src="https://github.com/user-attachments/assets/5c0b3dda-49cb-4201-ab4b-538a0143982e" />
+<img alt="image" src="https://github.com/user-attachments/assets/5c0b3dda-49cb-4201-ab4b-538a0143982e" />
 
 # Healthy Stew
 
