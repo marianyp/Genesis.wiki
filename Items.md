@@ -6,29 +6,23 @@ Flints can also be used to re-ignite an unlit campfire.
 
 <img width="256" height="256" alt="flints" src="https://github.com/user-attachments/assets/7963a737-591e-4df4-bc2f-44804441ad51" />
 
-# Clay Casts
+# Casts
 
-Clay Casts are used to craft various items such as tools, weapons, anvils, and even the Totem of Undying. Tool Casts, such as the Clay Sword Cast, Clay Shovel Cast, Clay Pickaxe Cast, etc., are all craftable. The Clay Shield and Clay Anvil casts are craftable after being unlocked via the Sculk Age and Trial Age. However, you can still use the casts before completing those ages if you happen to find them. Additionally, the Clay Totem Cast is not craftable at all.
+Casts are used to craft various items such as tools, weapons, anvils, and even the Totem of Undying. To use a Clay Cast, first cook it either on a Campfire or inside a Blast Furnace. Then, use the hardened cast inside of a [Assembly Table](https://github.com/marianyp/Genesis/wiki/Blocks#assembly-table). Tool casts, such as the Clay Sword Cast, Clay Shovel Cast, Clay Pickaxe Cast, etc., are all craftable. The Clay Shield and Clay Anvil casts are craftable after being unlocked via the Garden Age and the Sculk Age. However, you can still use the casts before completing those ages if you happen to find them. Additionally, the Clay Totem Cast is not craftable at all.
 
 The Clay Shield Cast, Clay Anvil Cast, and Clay Totem Cast can all be found in various chests and loot tables.
 
 | Cast | Loot Tables |
 | ---- | ----------- |
-| Clay Shield Cast | Monster Room Chest, Ancient City Chest, Buried Treasure Chest, Desert Pyramid Archaeology, Trail Ruins, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
-| Clay Anvil Cast | Monster Room Chest, Ancient City Chest, Buried Treasure Chest, Desert Pyramid Archaeology, Trail Ruins, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
-| Clay Totem Cast | Jungle Temple Chest, Desert Pyramid Chest, Desert Pyramid Archaeology, Trail Ruins, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
+| Clay Shield Cast | Ancient City Chest, Buried Treasure Chest, Desert Pyramid Archaeology, Monster Room Chest, Trail Ruins, Trial Chamber, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
+| Clay Anvil Cast | Ancient City Chest, Buried Treasure Chest, Desert Pyramid Archaeology, Monster Room Chest, Trail Ruins, Trial Chamber, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
+| Clay Totem Cast | Desert Pyramid Archaeology, Desert Pyramid Chest, Jungle Temple Chest, Trail Ruins, Trial Chamber, Hero of the Village Gift (Mason, Weaponsmith, and Toolsmith) |
 
-### Recipe Usage Examples
-
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/7a30024c-a276-48d1-b0ef-e2de87bfd807" />
-
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/0390c8db-e033-40c5-9b37-0cac30cf696f" />
+<img width="1024" height="128" alt="image" src="https://github.com/user-attachments/assets/ba23d7b7-7dcd-4fbe-a878-eb907f892b88" />
 
 <br />
 
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/0567ca14-d65f-4715-91e3-9d803fe87475" />
-
-<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/44508be6-4606-43d9-a0b8-6376e885fe8d" />
+<img width="1024" height="128" alt="image" src="https://github.com/user-attachments/assets/5c0b3dda-49cb-4201-ab4b-538a0143982e" />
 
 # Healthy Stew
 
