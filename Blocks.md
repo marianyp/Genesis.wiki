@@ -12,7 +12,7 @@ A new cauldron block that can be used to obtain various resources more convenien
 
 # Assembly Table
 
-A new workbench that is used for crafting a variety of items, such as tools, shields, and even anvils and totems. To use, place a [cast](https://github.com/marianyp/Genesis/wiki/Items#clay-casts) inside the cast slot. Then craft the item like normal.
+A new workbench that is used for crafting a variety of items, such as tools, shields, and even anvils and totems. To use, place a [cast](https://github.com/marianyp/Genesis/wiki/Items#casts) inside the cast slot. Then craft the item like normal.
 
 <img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/afc17634-67cb-46db-a1a9-fdf79b6da276" />
 
