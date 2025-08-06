@@ -17,9 +17,10 @@ Some ages must be completed in order. Ages that do not need to be completed in o
 | Age | Requirements | Unlocks |
 | --- | ------------ | ------- |
 | Leather | Initial Armor Age. Given to you when joining the world. | N/A |
-| Copper | Complete a [Trial Spawner](https://minecraft.wiki/w/Trial_Spawner) while wearing at least one leather armor piece. | Copper Armor |
-| Iron | Complete a [Ominous Trial Spawner](https://minecraft.wiki/w/Ominous_Trial_Spawner) while wearing at least one copper armor piece. | Iron Armor |
-| Diamond | Complete a [raid](https://minecraft.wiki/w/Raid). | Diamond Armor |
+| Copper | Kill 50 hostile mobs. | Copper Armor |
+| Iron | Complete a [Trial Spawner](https://minecraft.wiki/w/Trial_Spawner) while wearing at least one copper armor piece. | Iron Armor |
+| Diamond | Complete a [Ominous Trial Spawner](https://minecraft.wiki/w/Ominous_Trial_Spawner) while wearing at least one iron armor piece. | Diamond Armor |
+| Netherite | Complete a [raid](https://minecraft.wiki/w/Raid). | Netherite Armor |
 
 # Tools Category
 
@@ -30,6 +31,7 @@ Some ages must be completed in order. Ages that do not need to be completed in o
 | Copper | Break a stone tool item (sword, shovel, pickaxe, axe, or hoe). | Copper Tools |
 | Iron | Break a copper tool item (sword, shovel, pickaxe, axe, or hoe). | Iron Tools |
 | Diamond | Break an iron tool item (sword, shovel, pickaxe, axe, or hoe). | Diamond Tools |
+| Netherite | Break a diamond tool item (sword, shovel, pickaxe, axe, or hoe). | Netherite Tools |
 
 # Blocks Category
 
