@@ -53,4 +53,4 @@ Some ages must be completed in order. Ages that do not need to be completed in o
 | Wither | Kill the Wither. | Enchanted Golden Apples |
 | End | Complete all Story Ages. | The End Dimension |
 
-<img width="1008" height="559" alt="image" src="https://github.com/user-attachments/assets/74a3288c-3710-4241-a429-1adf9e5bc1b7" />
+<img alt="image" src="https://github.com/user-attachments/assets/74a3288c-3710-4241-a429-1adf9e5bc1b7" />
