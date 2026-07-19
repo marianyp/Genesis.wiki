@@ -2,11 +2,11 @@
 
 ### 💞 Natural Regeneration
 
-When creating a new world, the `naturalRegeneration` gamerule will be disabled by default. This only applies to new worlds.
+When creating a new world, the `naturalRegeneration` gamerule will be turned off by default. This only applies to new worlds.
 
-### 🌙 Brightness/Darkness
+### 🔥 Solace
 
-To make the game more challenging and further increase the value of torches, the brightness option in the game has been locked to 0. This can be changed via the `enforceMoodyBrightness` config option. See the [Configuration Page](https://github.com/marianyp/Genesis/wiki/Configuration) for more information.
+If you find yourself injured, eating nourishing food near a campfire will grant you the new Solace status effect, which gradually heals you. The effect persists unless you've fully healed, left the campfire's area, or taken damage.
 
 ### 🥤 Ominous Bottle Recipe
 
