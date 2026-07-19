@@ -1,1 +1,0 @@
-`enforceMoodyBrightness`: Prevents the brightness option from being changed and enforces a brightness level of 0. (Default: `true`)
