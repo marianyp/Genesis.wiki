@@ -4,8 +4,6 @@
 
 * [Ages](https://github.com/marianyp/Genesis/wiki/Ages)
 * [Blocks](https://github.com/marianyp/Genesis/wiki/Blocks)
-* [Configuration](https://github.com/marianyp/Genesis/wiki/Configuration)
-* [Datapacks](https://github.com/marianyp/Genesis/wiki/Datapacks)
 * [Items](https://github.com/marianyp/Genesis/wiki/Items)
 * [Miscellaneous Changes](https://github.com/marianyp/Genesis/wiki/Miscellaneous-Changes)
 * [Mod Support](https://github.com/marianyp/Genesis/wiki/Mod-Support)
