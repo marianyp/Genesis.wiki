@@ -31,29 +31,6 @@ The Clay Shield Cast, Clay Anvil Cast, and Clay Totem Cast can all be found in v
 
 <img alt="image" src="https://github.com/user-attachments/assets/5c0b3dda-49cb-4201-ab4b-538a0143982e" />
 
-# Healthy Stew
-
-Healthy Stew is a new food and healing item that gives Regeneration 1 for 10 seconds, healing two hearts. To craft it, you will need a bowl, one distinct type of vegetation, and two of another distinct type of vegetation. Valid vegetation can be configured via a datapack. See the [Datapacks page](https://github.com/marianyp/Genesis/wiki/Datapacks#healthy-stew-recipe) for more information.
-
-## Valid Vegetation
-
-* Allium
-* Apple
-* Beetroot
-* Blue Orchid
-* Cactus Flower
-* Carrot
-* Cornflower
-* Dandelion
-* Glow Berries
-* Melon Slice
-* Oxeye Daisy
-* Poppy
-* Pumpkin
-* Sweet Berries
-
-<img width="256" height="256" alt="healthy stew" src="https://github.com/user-attachments/assets/6ea48196-dcf0-4943-98d9-0193854d97d9" />
-
 # Enchanted Honey Bottle
 
 The Enchanted Honey Bottle is a new healing item that gives Regeneration 2 for 12.5 seconds, healing 5 hearts. It offers the same hunger points as regular Honey Bottles (3) and also clears poison effects. It is brewed using a [Honey Bottle](https://minecraft.wiki/w/Honey_Bottle) and a [Glistening Melon Slice](https://minecraft.wiki/w/Glistering_Melon_Slice) in a brewing stand.
