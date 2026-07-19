@@ -33,7 +33,7 @@ The Clay Shield Cast, Clay Anvil Cast, and Clay Totem Cast can all be found in v
 
 # Enchanted Honey Bottle
 
-The Enchanted Honey Bottle is a new healing item that gives Regeneration 2 for 12.5 seconds, healing 5 hearts. It offers the same hunger points as regular Honey Bottles (3) and also clears poison effects. It is brewed using a [Honey Bottle](https://minecraft.wiki/w/Honey_Bottle) and a [Glistening Melon Slice](https://minecraft.wiki/w/Glistering_Melon_Slice) in a brewing stand.
+The Enchanted Honey Bottle is a new healing item that gives Regeneration 2 for 15 seconds, healing 6 hearts. It offers the same hunger points as regular Honey Bottles (3) and also clears poison and wither effects. It is brewed using a [Honey Bottle](https://minecraft.wiki/w/Honey_Bottle) and a [Glistening Melon Slice](https://minecraft.wiki/w/Glistering_Melon_Slice) in a brewing stand.
 
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/a1207bfc-2228-4b5c-a842-83e0699b8521" />
 
