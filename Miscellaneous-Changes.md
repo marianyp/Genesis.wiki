@@ -6,7 +6,7 @@ When creating a new world, the `naturalRegeneration` gamerule will be turned off
 
 ### 🔥 Solace
 
-If you find yourself injured, eating nourishing food near a campfire will grant you the new Solace status effect, which gradually heals you. The effect persists unless you've fully healed, left the campfire's area, or taken damage.
+If you find yourself injured, eating nourishing food near a campfire will grant you the Solace status effect, which gradually heals you. The effect persists unless you've left the campfire's area, taken damage, or fully healed.
 
 ### 🥤 Ominous Bottle Recipe
 
