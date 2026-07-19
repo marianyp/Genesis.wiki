@@ -8,6 +8,12 @@ When creating a new world, the `naturalRegeneration` gamerule will be turned off
 
 If you find yourself injured, eating nourishing food near a campfire will grant you the Solace status effect, which gradually heals you. The effect persists unless you've left the campfire's area, taken damage, or fully healed.
 
+### 😴 Tiredness
+
+Tiredness is a metric that increases over time and can be seen in your inventory. To sleep, your tiredness must reach 100%, which is equivalent to 1 Minecraft day or 20 minutes. There are no negative effects caused by being tired; however, do remember that [phantoms](https://minecraft.wiki/w/Phantom) spawn after 3+ without sleep.
+
+<img width="362" height="332" alt="image" src="https://github.com/user-attachments/assets/ea35363c-928a-48f7-8c5c-958167282627" />
+
 ### 🥤 Ominous Bottle Recipe
 
 The Ominous Bottle can now be brewed using a Honey Bottle and a Fermented Spider Eye.
