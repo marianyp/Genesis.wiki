@@ -1,16 +1,6 @@
 Ages are the heart of the Genesis mod. Ages are a new type of Advancement that locks either an item, block, or dimension until the player completes the age.
 
-### Order & Frames
-
-Some ages must be completed in order. Ages that do not need to be completed in order can be identified by their advancement frame.
-
-<img alt="parent optional age frames" src="https://github.com/user-attachments/assets/3d32acb8-54a8-40ad-ad0e-1902feb4e3b8" />
-
-*Age Advancements with this frame do not need to be completed in order.*
-
-<img alt="parent required age frames" src="https://github.com/user-attachments/assets/39fd359d-1408-47a0-a1e5-b44f864261c2" />
-
-*Age Advancements with this frame require ALL previous ages to be completed first.*
+<img src="https://github.com/user-attachments/assets/d06f3627-f6a5-4cf9-9765-02d08d329e2d" />
 
 # Armor Category
 
@@ -53,4 +43,14 @@ Some ages must be completed in order. Ages that do not need to be completed in o
 | Wither | Kill the Wither. | Enchanted Golden Apples |
 | End | Complete all Story Ages. | The End Dimension |
 
-<img src="https://github.com/user-attachments/assets/d06f3627-f6a5-4cf9-9765-02d08d329e2d" />
+### Order & Frames
+
+Some ages must be completed in order. Ages that do not need to be completed in order can be identified by their advancement frame.
+
+<img alt="parent optional age frames" src="https://github.com/user-attachments/assets/3d32acb8-54a8-40ad-ad0e-1902feb4e3b8" />
+
+*Age Advancements with this frame do not need to be completed in order.*
+
+<img alt="parent required age frames" src="https://github.com/user-attachments/assets/39fd359d-1408-47a0-a1e5-b44f864261c2" />
+
+*Age Advancements with this frame require ALL previous ages to be completed first.*
