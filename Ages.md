@@ -43,7 +43,9 @@ Ages are the heart of the Genesis mod. Ages are a new type of Advancement that l
 | Wither | Kill the Wither. | Enchanted Golden Apples |
 | End | Complete all Story Ages. | The End Dimension |
 
-### Order & Frames
+---
+
+# Order & Frames
 
 Some ages must be completed in order. Ages that do not need to be completed in order can be identified by their advancement frame.
 
