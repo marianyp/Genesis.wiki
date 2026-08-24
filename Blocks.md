@@ -1,6 +1,6 @@
 # Terracotta Cauldron
 
-A new cauldron block that can be used to obtain various resources more conveniently. You can right-click either Dirt, Gravel, Soul Sand, or Soul Soil into a Terracotta Cauldron to insert it. Then you can either right-click the top of the cauldron with your hand or with a [Brush](https://minecraft.wiki/w/Brush). Using a brush is both faster and more efficient, as it yields a higher return.
+A new cauldron block that can be used to obtain various resources more conveniently. You can right-click either Dirt, Gravel, Soul Sand, or Soul Soil into a Terracotta Cauldron to insert it. Then you can either right-click the top of the cauldron with your hand or with a [Brush](https://minecraft.wiki/w/Brush). Using a brush is both faster and more efficient, yielding a higher return.
 
 | Block | Without Brush | With Brush |
 | ----- | ------------- | ---------- |
@@ -18,6 +18,6 @@ A new workbench that is used for crafting a variety of items, such as tools, shi
 
 # Kiln
 
-An early game block that doesn't require coal, charcoal, or any other traditional fuel to use. Instead, it is heated in-world using a campfire. It can be heated using either a regular Campfire or a Soul Campfire. The Kiln takes 45 seconds to cook one item, as opposed to Vanilla Minecraft's Furnace, which takes 10 seconds to cook one item.
+An early game block that doesn't require coal, charcoal, or any other traditional fuel to use. Instead, it is heated in-world using a campfire. It can be heated using either Fire, a Campfire, or a Soul Campfire. The Kiln takes 45 seconds to cook one item, compared to the Furnace in Vanilla Minecraft, which takes 10 seconds. As a trade-off, it is not compatible with hoppers.
 
 <img width="787" height="509" alt="image" src="https://github.com/user-attachments/assets/e043d367-e324-4f2b-8845-98e34c847cf6" />
