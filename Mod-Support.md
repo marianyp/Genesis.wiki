@@ -13,3 +13,16 @@ Most items, blocks, and entities in Genesis will show brief descriptions when th
 # [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated)
 
 Farmer's Delight knives have been locked behind the appropriate [Tool Ages](https://github.com/marianyp/Genesis/wiki/Ages#tools-category). 
+
+# [More Variants Mod Series](https://www.pnku.de/)
+
+- Shields from [More Shield Variants](https://www.curseforge.com/minecraft/mc-mods/more-shield-variants) can be crafted using a [Shield Cast](https://github.com/marianyp/Genesis/wiki/Items#casts).
+
+- Smokers from [More Smoker Variants](https://www.curseforge.com/minecraft/mc-mods/more-smoker-variants) are restricted by the [Proficiency: Smelting Age](https://github.com/marianyp/Genesis/wiki/Ages#proficiency-category).
+
+- Sticks from [More Stick Variants](https://www.curseforge.com/minecraft/mc-mods/more-stick-variants) can be used to start campfires.
+
+- Wooden tools from [More Tool Variants](https://www.curseforge.com/minecraft/mc-mods/more-tool-variants) are compatible with Genesis' age and instruction criteria.
+
+- Wooden weapons from [More Weapon Variants](https://www.curseforge.com/minecraft/mc-mods/more-weapon-variants) are compatible with Genesis' age and instruction criteria.
+
