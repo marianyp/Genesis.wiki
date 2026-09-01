@@ -36,7 +36,7 @@ Ages are the heart of the Genesis mod. Ages are a new type of Advancement that l
 | --- | ------------ | ------- |
 | Survival | Initial Story Age. Unlocked upon joining the world. | N/A |
 | War | Complete a [raid](https://minecraft.wiki/w/Raid). | Clay Shield Cast |
-| Ocean | Kill 3 Elder Guardians. | Trident |
+| Ocean | Complete an [Ocean Monument](https://minecraft.wiki/w/Ocean_Monument). | Trident |
 | Sculk | Open a chest inside an Ancient City. | Clay Anvil Casts |
 | Wither | Kill the Wither. | Enchanted Golden Apples |
 | End | Complete all Story Ages. | The End Dimension |
