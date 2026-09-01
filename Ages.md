@@ -7,7 +7,7 @@ Ages are the heart of the Genesis mod. Ages are a new type of Advancement that l
 | Age | Requirements | Unlocks |
 | --- | ------------ | ------- |
 | Leather | Initial Armor Age. Unlocked upon joining the world. | N/A |
-| Copper | Accumulate 10 in-game days of playtime. | Copper Armor |
+| Copper | Obtain 25 levels of XP. | Copper Armor |
 | Iron | Complete a [Trial Spawner](https://minecraft.wiki/w/Trial_Spawner) while wearing at least one copper armor piece. | Iron Armor |
 | Diamond | Complete a [Ominous Trial Spawner](https://minecraft.wiki/w/Ominous_Trial_Spawner) while wearing at least one iron armor piece. | Diamond Armor |
 
