@@ -45,6 +45,6 @@ There are now Raw Item/Block variants for every vanilla ore, including Ancient D
 
 <img alt="array of raw ores" src="https://github.com/user-attachments/assets/b274d4b1-a47b-44f6-8451-7e958bc59c10" />
 
-# Pale Garden Explorer Map & Deep Dark Explorer Map
+# Deep Dark Explorer Map
 
-The Pale Garden biome and Ancient City structure can now both be found using the newly added Explorer Maps. Similar to other [Explorer Maps](https://minecraft.wiki/w/Explorer_Map), these maps can be found through trading with a Cartographer. The Pale Garden Explorer Map appears in Apprentice Cartographer trades, and the Deep Dark Explorer Map appears in Journeyman trades.
+The Ancient City structure can now be found using its new Explorer Map. Similar to other [Explorer Maps](https://minecraft.wiki/w/Explorer_Map), this map can be found through trading with a Cartographer; specifically, a Journeyman Cartographer.
