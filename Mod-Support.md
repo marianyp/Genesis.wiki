@@ -12,7 +12,7 @@ Most items, blocks, and entities in Genesis will show brief descriptions when th
 
 # [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated)
 
-Farmer's Delight knives have been locked behind the appropriate [Tool Ages](https://github.com/marianyp/Genesis/wiki/Ages#tools-category). 
+Farmer's Delight knives are locked behind the appropriate [Tool Ages](https://github.com/marianyp/Genesis/wiki/Ages#tools-category). Additionally, in 26.3, Farmer's Delight Straw Beds properly interact with Genesis' tiredness mechanic. For more information, see the [Tiredness](https://github.com/marianyp/Genesis/wiki/Tiredness#-farmers-delight-compatibility) wiki page.
 
 # [More Variants Mod Series](https://www.pnku.de/)
 
