@@ -1,6 +1,6 @@
 Tiredness is a metric that increases over time and is displayed in your inventory. To sleep, your tiredness must reach 100%, which equates to 1 [daylight cycle](https://minecraft.wiki/w/Daylight_cycle) or 20 minutes. Tiredness itself has no negative effects. However, do keep in mind that [phantoms](https://minecraft.wiki/w/Phantom) still spawn after 3 or more days without sleep.
 
-The Tiredness mechanic can be disabled by setting the `genesis:tiredness_rate` game rule to `0`. For more information, view the [Game Rules](https://github.com/marianyp/Genesis/wiki/Game-Rules) wiki page.
+Tiredness can be disabled by setting the `genesis:tiredness_rate` game rule to `0`. For more information, view the [Game Rules](https://github.com/marianyp/Genesis/wiki/Game-Rules) wiki page.
 
 <img width="362" height="332" alt="image" src="https://github.com/user-attachments/assets/ea35363c-928a-48f7-8c5c-958167282627" />
 
