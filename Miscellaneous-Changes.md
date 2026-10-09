@@ -29,3 +29,7 @@ Clay and Flint now appear in [bonus chests](https://minecraft.wiki/w/Bonus_Chest
 ## 🏷️ Vanilla Cauldron
 
 The vanilla Cauldron has been renamed to the Iron Cauldron based on the addition of the Clay/Terracotta Cauldron.
+
+## 🎆 Celebration Effects
+
+When the player finally defeats the Ender Dragon, fireworks will now spawn to celebrate all of the completed ages and the overall hard work it took to conquer The End.
