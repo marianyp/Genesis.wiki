@@ -6,11 +6,13 @@ Tiredness itself has no negative effects. However, do keep in mind that [phantom
 
 ## 🛏️ Straw Beds
 
-Unlike regular beds, which reset your tiredness to 0%, [Straw Beds](https://minecraft.wiki/w/Straw_Bed) only reduce it to 50%. This lets you maximize daylight, allowing for up to 30 consecutive minutes of daylight.
+Unlike regular beds, which reset your tiredness to 0%, [Straw Beds](https://minecraft.wiki/w/Straw_Bed) only reduce it to 50%. This lets you maximize daylight, allowing for up to 30 consecutive minutes of daylight. As a result, though, Straw Beds will also give you the **Poorly Rested** status effect.
 
-As a result, though, Straw Beds will also give you the **Poorly Rested** status effect. Poorly Rested doesn't directly harm the player. Instead, it prevents you from sleeping in Straw Beds. The status effect is removed once you sleep in a regular bed.
+## 😴 Poorly Rested
 
-### Farmer's Delight Compatibility
+Poorly Rested is a status effect that doesn't directly harm the player. Instead, it prevents you from sleeping in Straw Beds to stop players from cheesing the tiredness system. The status effect is removed once you sleep in a regular bed.
+
+## 🌾 Farmer's Delight Compatibility
 
 [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated) adds its own [Straw Beds](https://minecraft.wiki/w/Straw_Bed), which are cheaper to craft than regular [Straw Beds](https://minecraft.wiki/w/Straw_Bed). To account for this, sleeping in one gives you **Poorly Rested II**.
 
