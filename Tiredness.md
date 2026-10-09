@@ -14,6 +14,6 @@ Poorly Rested is a status effect that doesn't directly harm the player. Instead,
 
 ## 🌾 Farmer's Delight Compatibility
 
-[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated) adds its own [Straw Beds](https://minecraft.wiki/w/Straw_Bed), which are cheaper to craft than regular [Straw Beds](https://minecraft.wiki/w/Straw_Bed). To account for this, sleeping in one gives you **Poorly Rested II**.
+[Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated) adds its own [Straw Beds](https://minecraft.wiki/w/Straw_Bed), which happen to be cheaper to craft than regular [Straw Beds](https://minecraft.wiki/w/Straw_Bed). To account for this, sleeping in one gives you **Poorly Rested II**.
 
-Poorly Rested II is still harmless, but requires sleeping in a regular bed twice to fully remove the effect. Because of this, Farmer's Delight Straw Beds are less effective for maximizing the amount of time you can spend in daylight.
+Poorly Rested II is still harmless, but requires sleeping in a regular bed twice to fully remove the effect. Because of this, Farmer's Delight's Straw Beds are less effective for maximizing the amount of time you can spend in daylight.
