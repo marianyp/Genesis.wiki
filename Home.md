@@ -8,3 +8,4 @@
 * [Items](https://github.com/marianyp/Genesis/wiki/Items)
 * [Miscellaneous Changes](https://github.com/marianyp/Genesis/wiki/Miscellaneous-Changes)
 * [Mod Support](https://github.com/marianyp/Genesis/wiki/Mod-Support)
+* [Tiredness](https://github.com/marianyp/Genesis/wiki/Tiredness)
